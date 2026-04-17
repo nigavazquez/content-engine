@@ -1,0 +1,59 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+config/.env
+
+# API keys / credentials
+*.pem
+*.key
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.Python
+python/.venv/
+python/venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Node.js
+node_modules/
+node/.env
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Output content (generated, not source-controlled)
+output/
+
+# Input drafts (personal notes, may contain sensitive ideas)
+input/drafts/
+input/ideas/
+input/trending/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
