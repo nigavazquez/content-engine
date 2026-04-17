@@ -1,0 +1,104 @@
+# Content Engine - Configuración global
+
+# Autor
+author:
+  name: "Nicolas Vazquez" # Tu nombre
+  role: "VP/Director of Engineering"
+  company: "" # Tu empresa (opcional, para contexto)
+  linkedin_url: "https://www.linkedin.com/in/vazquezng/"
+  medium_url: "https://blog.nigav.net/"
+  twitter_handle: "vazquezng"
+
+# Idiomas
+languages:
+  primary: "es"
+  translate_to: ["en"]
+
+# Plataformas (orden de prioridad)
+platforms:
+  - name: linkedin
+    priority: 1
+    max_chars: 3000
+    style: "professional, conversational"
+  - name: medium
+    priority: 2
+    min_words: 800
+    max_words: 1500
+    style: "in-depth, educational"
+  - name: twitter
+    priority: 3
+    max_chars_per_tweet: 280
+    min_tweets: 3
+    max_tweets: 8
+    style: "concise, punchy"
+
+# Tono y voz
+voice:
+  perspective: "first_person" # Experiencias propias en primera persona
+  tone: "direct, authentic, no-bullshit"
+  avoid:
+    - "en el mundo actual"
+    - "es importante mencionar"
+    - "sin lugar a dudas"
+    - "cabe destacar"
+    - frases genéricas de consulting
+    - jerga corporativa vacía
+  prefer:
+    - anécdotas reales
+    - números específicos
+    - frameworks accionables
+    - opiniones con fundamento
+
+# Temas principales
+topics:
+  - scaling-teams
+  - technical-strategy
+  - engineering-culture
+  - hiring
+  - managing-managers
+  - incident-management
+  - developer-productivity
+  - architecture-decisions
+  - tech-debt
+  - performance-management
+  - cross-functional-collaboration
+  - remote-hybrid-teams
+
+# Fuentes para el researcher
+sources:
+  newsletters:
+    - name: "Pragmatic Engineer"
+      url: "https://newsletter.pragmaticengineer.com"
+    - name: "LeadDev"
+      url: "https://leaddev.com"
+    - name: "InfoQ"
+      url: "https://www.infoq.com/engineering-management/"
+    - name: "Engineering Leadership"
+      url: "https://newsletter.eng-leadership.com"
+  aggregators:
+    - name: "HackerNews"
+      url: "https://news.ycombinator.com"
+      filter: "engineering management, tech leadership"
+  blogs:
+    - name: "Stripe Engineering"
+      url: "https://stripe.com/blog/engineering"
+    - name: "Netflix Tech Blog"
+      url: "https://netflixtechblog.com"
+    - name: "Shopify Engineering"
+      url: "https://shopify.engineering"
+
+# Calendario de publicación sugerido
+calendar:
+  # Mejores horarios por plataforma (ajustar según tu audiencia)
+  linkedin:
+    best_days: ["tuesday", "wednesday", "thursday"]
+    best_hours: ["8:00", "12:00", "17:00"]
+    timezone: "America/Argentina/Buenos_Aires" # Ajustar a tu zona
+  medium:
+    best_days: ["tuesday", "thursday", "saturday"]
+    best_hours: ["10:00", "14:00"]
+    timezone: "America/Argentina/Buenos_Aires"
+  twitter:
+    best_days: ["monday", "wednesday", "friday"]
+    best_hours: ["9:00", "13:00", "18:00"]
+    timezone: "America/Argentina/Buenos_Aires"
