@@ -36,10 +36,8 @@ yarn-error.log*
 # Output content (generated, not source-controlled)
 output/
 
-# Input drafts (personal notes, may contain sensitive ideas)
-input/drafts/
-input/ideas/
-input/trending/
+# Input content (personal notes, trending, drafts, strategies, adaptations)
+input/
 
 # macOS
 .DS_Store
@@ -57,3 +55,10 @@ input/trending/
 # Logs
 logs/
 *.log
+
+# Claude Code worktrees
+.claude/worktrees/
+
+# Local Claude Code / MCP config
+.claude/settings.local.json
+.mcp.json
