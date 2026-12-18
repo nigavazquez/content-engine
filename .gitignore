@@ -62,3 +62,7 @@ logs/
 # Local Claude Code / MCP config
 .claude/settings.local.json
 .mcp.json
+
+# sdlc (gate)
+.claude/sdlc/lease.json
+.claude/sdlc/cache.json
