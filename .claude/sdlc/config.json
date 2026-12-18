@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "server_url": "http://localhost:3100",
+  "workspace": "nigav",
+  "default_branch": "main",
+  "protected_branches": [
+    "main"
+  ],
+  "exclude": [],
+  "installed_from": "995adcd41b8d53b68b9f60b55fa269c70615939d",
+  "installed_with": {
+    "version": "0.2.1",
+    "origin": "npm"
+  },
+  "mcp_name": "sdlc-local",
+  "git_hook": "observe",
+  "agent_marks": [
+    "claude"
+  ]
+}
