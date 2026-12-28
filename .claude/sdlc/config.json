@@ -9,7 +9,7 @@
   "exclude": [],
   "installed_from": "995adcd41b8d53b68b9f60b55fa269c70615939d",
   "installed_with": {
-    "version": "0.2.1",
+    "version": "0.3.0",
     "origin": "npm"
   },
   "mcp_name": "sdlc-local",
